@@ -1,0 +1,317 @@
+
+
+
+upgrades
+
+-Highlight listing
+When a user purchases a highlight upgrade, their listing is typically:
+	•	Given a colored background (e.g., yellow or light blue, neon pink etc. let users choose) to contrast with standard listings.
+	•	Bordered or boxed to look more prominent.
+	
+Purpose:
+The main goal is to increase visibility and clicks on that listing by drawing users' eyes toward it. It’s one of several visual enhancement upgrades often offered alongside things like “bump to top,” “featured placement,” or “urgent badge.”
+Example:
+If you have a list of escort profiles or classified ads, most are plain. A user who pays for a "highlight" will have their ad appear with a bold color or background, making it easier to spot while users scroll through.
+Why Users Pay for It:
+	•	To get more views and messages than standard listings.
+	•	To look more professional or trustworthy.
+	•	To stand out in crowded categories where many similar listings exist.
+
+-Specials Upgrade
+This will be a filter option**
+
+A Specials Tag Upgrade is a premium feature that allows models to display a "Specials" badge or tag on their listing when they’re offering limited-time rates, deals, or exclusive services that are different from their regular offerings.
+What It Does:
+	•	Adds a visible "Specials" or “Limited-Time Offer” tag to the model’s profile or ad.
+	•	Optionally displays a short note or icon (e.g., “Discount Today,” “New Client Rate,” “2-for-1,” “Free Add-On”).
+	•	This can be filtered / sorted to display listings w/ specials upgrade 
+Purpose:
+To help models:
+	•	Attract attention quickly by promoting a time-sensitive offer.
+	•	Boost visibility by being shown in the “specials” filter when enabled and engagement during slower periods or to promote new services.
+	•	Encourage impulse bookings from clients who don’t want to miss the deal.
+Why Users Pay for It:
+	•	To stand out when offering something unique for a short time.
+	•	To boost bookings during slow days or off-peak hours.
+	•	To test new services or pricing without changing their main profile.
+Example:
+A model usually charges $300/hour, but she's offering a $200/hour special for one weekend. She buys the Specials Tag Upgrade, and her listing shows a highlighted “Specials” badge with a note like “Weekend Deal – Limited Time.”
+
+
+
+
+-Image Slideshow Upgrade
+
+The Rotating Images Upgrade (also called Image Slideshow Upgrade) is a premium feature that allows a model’s listing to display multiple photos in a slideshow format directly on the homepage, search results, or category pages—before a visitor clicks into the full profile.
+What It Does:
+	•	Automatically rotates through several of the model’s uploaded images (e.g., every few seconds).
+	•	Replaces the static thumbnail with an eye-catching slideshow.
+	•	May include smooth transitions like fade or slide effects.
+Purpose:
+To grab attention faster and give potential clients a better preview of the model’s appearance and vibe without having to click. It increases the chances of engagement by showing variety upfront.
+Why Users Pay for It:
+	•	To show off more than one look or outfit right on the main page.
+	•	To stand out in search results where most listings only show a single image.
+	•	To increase click-through rate and bookings by giving a stronger visual teaser.
+Example:
+A typical listing shows just one image. A model with the Rotating Images Upgrade will have a live slideshow that flips through 4–5 of her best photos, instantly making her listing more dynamic and noticeable.
+
+
+
+
+-The Paid Listing Upgrade 
+
+is a unique premium feature that allows free-tier users to appear in the Paid Listings filter—a view typically reserved for VIP or Elite members—without purchasing a full membership plan.
+
+✅ What It Does:
+	•	Displays the listing when the "Paid Listings" filter is active, even if the user is on a free account.
+	•	Bypasses the usual membership requirement to be shown in filtered paid-only views.
+	•	Overrides default behavior where free-tier listings are hidden when visitors filter for VIP/Elite models only.
+
+❌ What It Doesn’t Do:
+	•	It does not grant membership perks (like posting multiple ads, early bumps, etc.).
+	•	Other upgrades alone won’t make a listing appear in the paid filter—this specific upgrade is required.
+
+Why It’s Useful:
+	•	Allows models on a budget to get premium visibility without a full-month commitment.
+	•	Great for those who want to test paid exposure, promote a short-term visit, or appear among elite profiles for a limited time.
+	•	Offers more flexibility and control without requiring full-tier upgrades.
+
+Example:
+A model on the Free tier purchases the Paid Listing Upgrade. When a client uses the "Show Paid Listings Only" filter, her ad appears alongside VIP and Elite models—even though she hasn’t upgraded her full account. Other Free users without this upgrade remain hidden.
+
+
+
+
+-The Bump Anytime Upgrade
+
+ is a premium feature that allows users to instantly refresh and move their listing to the top of its category or search results at any time, regardless of their account tier or the standard bump cooldown.
+
+🔄 What It Does:
+	•	Immediately pushes the listing to the top of its category or relevant search results.
+	•	Bypasses the normal bump cooldown (e.g., 4 hours for Free tier, 2 hours for VIP, etc.).
+	•	Can be used whenever the user wants, even if their next regular bump isn’t available yet.
+
+✅ Benefits:
+	•	Gives maximum flexibility for timing visibility boosts (e.g., during peak browsing hours).
+	•	Increases the chance of being seen and booked faster.
+	•	Helps users stay competitive in busy categories or cities.
+
+🔒 Restrictions:
+	•	This upgrade only allows one bump anytime per purchase (unless it's bundled or sold in packs).
+	•	Does not change the normal bump interval rules for the user’s tier—it works in addition to them, not instead.
+
+Example:
+A Free-tier user normally has to wait 4 hours between bumps. But she buys the Bump Anytime Upgrade—and instantly pushes her ad back to the top, even if it’s only been 30 minutes since the last bump.
+
+
+---
+
+
+-The Homepage Upgrade 
+
+(Limited Spots) is a premium feature that places a model’s listing in a dedicated section on the website’s homepage, where it gets maximum visibility—but with only a limited number of spots available to maintain exclusivity and impact.
+
+🏠 What It Does:
+	•	Displays the model’s ad or profile directly on the homepage—often the most visited page on the site.
+	•	Gives the listing priority placement above category or search results.
+	•	Only a fixed number of listings (e.g., 5–10) are shown at once, ensuring less competition and more exposure per listing.
+
+🔥 Key Benefits:
+	•	Massive visibility boost—homepage traffic means more eyes, clicks, and bookings.
+	•	Exclusive real estate—limited availability makes each spot more powerful.
+	•	Helps models stand out from thousands of listings with premium positioning.
+	•	Ideal for new arrivals, travel notices, or special promotions.
+
+⛔ Limitations:
+	•	Limited spots mean it’s first come, first served—if all spots are taken, users must wait or upgrade later.
+	•	Only active listings with this upgrade appear in the homepage section.
+	•	Does not guarantee top position within the homepage area—may rotate or sort based on time of upgrade or tier level.
+
+Example:
+A model purchases the Homepage Upgrade, and her ad now appears on the homepage along with just 9 others. Every visitor to the site sees her instantly, increasing her chances of being clicked and booked. Meanwhile, thousands of other listings remain inside category pages or search results.
+
+
+-Category/Subcategory/State/City – Top & Bottom Banner Upgrades
+
+
+These premium ad placements allow entertainers to display large, eye-catching banners at the top or bottom of listings for a specific category and city. They’re designed for maximum visibility within a targeted local audience, like “Female Escorts in Saint Louis, Missouri.”
+How It Works: For each city and subcategory (e.g., Saint Louis / Female Escorts):
+•  Top Banner Upgrade: A prominent banner placed above the listings, just below the menu, breadcrumbs, and filters. It’s the first thing visitors see when browsing that section.
+•  Bottom Banner Upgrade: A banner placed below the listings, right before the pagination or “Next Page” button. Perfect for grabbing attention as users finish scrolling through ads.
+Banner Rotation:
+•  Each banner spot (top or bottom) rotates among 3 available ads, ensuring multiple entertainers get visibility.
+•  Rotation may be random or time-based (e.g., switching every few seconds or on page refresh).
+•  Clicking a banner directs users to the entertainer’s profile or ad.
+Key Benefits:
+•  Targeted Visibility: Reaches users actively browsing a specific category and city.
+•  High Exposure: Stands out in a chosen market (city + category).
+•  Visual Impact: Large banners dominate the page, outshining standard listings.
+•  Strategic Advantage: Ideal for owning a local market, promoting special visits, or boosting brand recognition.
+Example: An entertainer in Saint Louis under “Female Escorts” purchases the Top Banner Upgrade. Her banner appears above all listings in that section, ensuring she’s the first thing visitors see. If she also buys the Bottom Banner Upgrade, her banner shows again at the end of the listings, recapturing attention before users navigate away.
+
+
+-Personals Interstitial Banner Upgrade
+
+
+This premium feature lets entertainers place eye-catching banner ads within personals sections, targeting users browsing specific categories like “Colorado / Denver / Personals / Woman for Man.” These ads appear between posts to maximize visibility.
+How It Works:
+•  Entertainers purchase banner ad placements for any personals subcategory in any city.
+•  Banners appear after every 15th listing, ensuring repeated exposure as users scroll.
+•  Multiple entertainers can share the same slot, with banners rotating (based on time or page load).
+•  Clicking a banner directs users to the entertainer’s profile or ad.
+Example: An escort in Denver targets the “Woman Seeking Man” personals section in Colorado / Denver. Her banner ad appears after every 15th post, standing out as users browse. It’s clearly marked as an ad, ensuring it grabs attention among user-submitted posts.
+Ad Design:
+•  Banners are visually distinct with a unique background and a “Sponsored” or “Promoted by Entertainer” label.
+•  They can include a photo, name, headline, and call-to-action (e.g., “Available Tonight in Denver”).
+•  Designed to blend naturally while standing out as premium ads.
+Duration Options:
+•  Choose from 1-day, 3-day, 7-day, or 30-day ad runs.
+•  Banners stay in rotation for the entire period and can be renewed or extended anytime.
+•  Targeting and duration are independent of membership tier.
+Benefits:
+•  Reach users browsing personals, beyond standard escort listings.
+•  Appear multiple times per page for greater visibility.
+•  Ideal for promoting last-minute availability, tour dates, or unique services.
+•  Boosts brand awareness and attracts clicks from a high-interest audience.
+
+
+
+
+
+
+
+
+
+
+
+
+
+	◦	tiers
+
+free- 
+2 ads
+
+8 photos 
+
+1 video (youtube video only may not upload videos)
+
+available now every 6 hours (available now remains on for 4 hours unless turned off sooner after the 4 hours users must wait 6 hours before enabling the feature again) 
+
+Bump to top every 4 hours 
+
+
+
+
+basic-
+3 ads (only 2 max per same city’s category no more than 2 listings may appear in the same city category but users may post 2 max in the same city category) 
+
+16 images per listing 
+
+2 videos models may upload video to their listings 
+
+available now- anytime 
+
+bump listings - every 2 hours (1x per category so therefore models with multiple listings in the same category may only bump 1 listing in that category every 2 hours) 
+
+get basic badge and appear in paid listings filter 
+
+VIP
+
+4 ads 
+
+32 images per listing
+
+4 videos models may upload video to their listings available
+
+available now anytime 
+
+bump listings every hour 
+
+vip badge appears in paid listings filter 
+
+10% off upgrades
+
+
+Elite 
+
+5 ads
+
+40 images 
+
+8 videos
+
+available now anytime
+
+bump listings every 30 minutes 
+
+elite badge appears in paid filter 
+
+15% off upgrades 
+
+
+Categories
+
+
+Personals Categories
+Organized into three main groups to reflect relationship intent and simplify navigation.
+1.  Romantic/Sexual Connections
+	•  W4M (Women for Men)
+	•  M4W (Men for Women)
+	•  M4M (Men for Men)
+	•  W4W (Women for Women)
+	•  Trans/Non-Binary Seeking
+		•  Trans Women
+		•  Trans Men
+		•  Non-Binary
+	•  Seeking Trans/Non-Binary
+		•  Trans Women
+		•  Trans Men
+		•  Non-Binary
+	•  Casual Encounters
+2.  Swingers Lifestyle 
+	•  Couples Seeking
+		•  Singles
+		•  Couples
+	•  Seeking Couples
+		•  Singles
+		•  Groups
+3.  Non-Romantic Connections
+	•  Friendship
+		•  Platonic
+		•  Activity Partners
+	        •  Long-Term Relationships
+
+Models Categories
+Organized by service type, with subcategories for specificity, ensuring clear distinctions between professional offerings.
+1.  Escorts
+	•  Female Escorts
+	•  Male Escorts
+	•  Trans Escorts
+	•  Non-Binary Escorts
+	
+2.  BDSM & Fetish
+	•  Dominants
+	•  Submissives
+	•  Switches
+	•  Fetish & Roleplay
+		•  Crossdressers
+		•  Roleplay Specialists
+		•  Bondage Specialists
+           •BDSM educators 
+3.  Massage
+	•  Sensual Massage
+		•  Tantra
+		•  Nuru
+		•  FBSM
+	•  Therapeutic Massage
+		•  Reiki
+		•  Swedish/Deep Tissue
+		•  Sports Massage
+
+
+Content Creators
+-All content creators
+-Solo content 
+-Multi partner content
+-SFW content 

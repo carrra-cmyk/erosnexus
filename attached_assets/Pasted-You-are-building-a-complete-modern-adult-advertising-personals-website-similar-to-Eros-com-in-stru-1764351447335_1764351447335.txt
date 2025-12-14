@@ -1,0 +1,132 @@
+You are building a complete modern adult-advertising & personals website similar to Eros.com in structure, layout, and UI quality.
+Build a full multi-page Next.js 15 website with a dark luxury theme, neon accents, and a polished interface matching Eros.com, Tryst.link, and Slixa.
+🎨 Design Requirements
+Use:
+Dark glossy background: #0a0a0f
+Primary text: #ffffff
+Secondary text: #b5b5c3
+Accent colors:
+Hot Pink: #ff2fb2
+Electric Blue: #3cbaff
+Gold: #f7c948
+Use hover animations, rounded cards, smooth transitions, modern grid layouts, Bunny.net fonts, and Framer Motion for motion.
+📌 CRITICAL: Full Navigation Bar Requirements
+Create a global navigation bar that appears on every page.
+The navbar must look sleek and modern like Eros.com and include:
+Top-Level Navigation Bar
+Logo (top-left)
+Main Search Bar
+Search by name, keyword, ethnicity, services, etc.
+Location Selector Dropdown
+All 50 US states → major cities
+Admin-editable
+Categories Dropdown
+Example categories: Escorts, Fetish, Massage, BDSM, Dommes, Striptease, Companions, and custom admin categories
+Navigation Links
+Home
+Browse Locations
+Browse Categories
+Classifieds
+FAQ
+Contact
+Right-Side Menu
+Login / Register
+Post Your Ad (highlighted button for Entertainers)
+Mobile Hamburger Menu
+Responsive drawer with all links + search + filters
+Mobile Bottom Sticky Navigation (Like Eros.com mobile)
+Home
+Search
+Locations
+Categories
+Account
+📄 Required Pages to Generate
+Landing Page
+Hero search section
+Browse by Location grid
+Browse by Category grid
+Featured carousel
+Testimonials
+Auth Pages
+Login
+Register (Entertainers only)
+Forgot password
+Verify email
+Profile setup steps
+Entertainer Dashboard
+Profile overview
+Create & manage listings
+Membership tiers
+Love Coins wallet
+Buy Love Coins
+Settings
+Public Profile Page
+Header image
+Carousel (photos + videos)
+Bio + stats
+Rates + services
+Availability
+Reviews placeholder
+Listings Pages (Eros-style)
+Location pages
+Category pages
+Filters sidebar
+Search results
+Pagination
+Premium upgrades (highlight, featured, VIP card sizes)
+Listing Details Page
+Large slider
+About section
+Rates
+Verified badges
+Contact button
+Classifieds Pages
+Simple personals list (list/thumbnail)
+Create a personal ad
+Manage personal ads
+Static Pages
+About
+Contact
+Terms
+Privacy
+2257 compliance
+Community guidelines
+Safety tips
+Admin Dashboard
+Manage locations
+Manage categories
+Manage listings
+Manage users
+Manage Love Coins & pricing
+Review reports
+⚙️ Technical Requirements
+Next.js 15 App Router
+TailwindCSS with custom theme (use my palette)
+Bunny.net-safe fonts
+Framer Motion animations
+Swiper.js for image sliders
+Responsive design
+Reusable components:
+Navbar (desktop + mobile)
+Footer
+Listing cards
+Profile cards
+Buttons
+Modals
+Filtering sidebar
+Search bars
+Pagination
+Category chips
+Location dropdown
+✔️ Output Requirements
+You must output:
+All pages, layouts, routes
+All components (especially the navbar)
+Global Tailwind theme
+Dummy JSON data
+Preview-ready layout
+Realistic Eros-style modern UI
+Do not skip the navbar.
+Do not simplify the design.
+Do not use Google Fonts.
+Match the visual quality, flow, and layout patterns of Eros.com.
